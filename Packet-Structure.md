@@ -1,3 +1,5 @@
-More to come.
+More to come. For now, here's a class diagram:
 
-![MemcachedBinaryPacket class diagram](images/packet-structure.png)
+
+
+![MemcachedBinaryPacket class diagram](https://raw.githubusercontent.com/wiki/kog/cachesplain/images/packet-structure.png)
