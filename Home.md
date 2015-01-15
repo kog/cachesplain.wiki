@@ -57,7 +57,7 @@ This page intentionally left mostly blank.
    <td><a href="http://www.nuget.org/packages/NUnit/2.6.4">NUnit 2</a></td>
    <td>2.6.4</td>
    <td><a href="http://nunit.org/nuget/license.html">NUnit License</a></td>
-   <td>Application-level expression based filtering</td>
+   <td>Unit testing</td>
  </tr>
 
 </table>
