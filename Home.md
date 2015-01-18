@@ -60,4 +60,12 @@ This page intentionally left mostly blank.
    <td>Unit testing</td>
  </tr>
 
+ <tr>
+   <td><a href="https://www.nuget.org/packages/Moq/4.2.1409.1722">Moq</a></td>
+   <td>4.2.1409.1722</td>
+   <td><a href="http://opensource.org/licenses/bsd-license.php">2 Clause BSD</a></td>
+   <td>Mocking things for testing</td>
+ </tr>
+
+
 </table>
