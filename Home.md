@@ -67,5 +67,11 @@ This page intentionally left mostly blank.
    <td>Mocking things for testing</td>
  </tr>
 
+ <tr>
+   <td><a href="http://www.nuget.org/packages/Newtonsoft.Json/6.0.8">Json.NET</a></td>
+   <td>6.0.8</td>
+   <td><a href="https://github.com/JamesNK/Newtonsoft.Json/blob/7c57b1663cc9e24aad03b82019400f0348d69346/LICENSE.md">MIT</a></td>
+   <td>JSON serialization</td>
+ </tr>
 
 </table>
